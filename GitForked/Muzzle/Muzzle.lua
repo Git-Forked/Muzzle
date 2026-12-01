@@ -2162,6 +2162,7 @@ Muzzle = {
 	'Irul',
 	'Irull',
 	'Isenshire',
+	'Iseult',
 	'Isildae',
 	'Isindule',
 	'Isoldeh',
