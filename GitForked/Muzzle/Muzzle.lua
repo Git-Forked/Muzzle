@@ -1238,6 +1238,7 @@ Muzzle = {
 	'Ecathil',
 	'Ece',
 	'Ececap',
+	'Echaeron',
 	'Ecled',
 	'Edainne',
 	'Edelewine',
