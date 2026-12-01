@@ -628,6 +628,7 @@ Bregdan
 Bregwulf
 Brendon
 Brengun
+Brenroc
 Brethren
 Briarlyn
 Briarthorn
@@ -871,6 +872,7 @@ Coldbearbeer
 Coljackoneill
 Collatina
 Colmcilla
+Colthoron
 Compassionate
 Connistua
 Cookinggirl
@@ -988,6 +990,7 @@ Dagdreth
 Daggni
 Daggonit
 Dagonei
+Dagornir
 Dagothlos
 Dagreth
 Daksy
@@ -1210,6 +1213,7 @@ Eadwaerd
 Eadweth
 Eaedmund
 Ealaer
+Ealeth
 Eamyre
 Eanson
 Earencano
@@ -1347,6 +1351,7 @@ Emildan
 Emillina
 Emmerreth
 Emretnuh
+Emrilo
 Emylraeb
 Enchanting
 Endirthiel
@@ -1565,6 +1570,7 @@ Folkeraldd
 Fonzzie
 Foolscap
 Foox
+Forannuir
 Fordiel
 Fordolk
 Foreignoakenshield
@@ -2373,6 +2379,7 @@ Kirihylda
 Kirine
 Kirinwyn
 Kirisania
+Kirithrelaf
 Kissyfur
 Kithrii
 Kitrael
@@ -2503,6 +2510,7 @@ Lendawen
 Lendless
 Lengethmorn
 Lengost
+Lenithrien
 Leofrex
 Leotie
 Leotwyna
@@ -3045,6 +3053,7 @@ Niayah
 Niben
 Nichichi
 Nidland
+Nie
 Niendil
 Nightmare
 Nilthrandir
@@ -3693,6 +3702,7 @@ Sigininbar
 Sigmodi
 Signe
 Sigrid
+Sigrund
 Sigskogi
 Silcia
 Sildag
@@ -4282,6 +4292,7 @@ Valdemar
 Valderak
 Valdhame
 Valdho
+Valdhshade
 Valdhstorm
 Valdhzoom
 Valdifar
@@ -4469,6 +4480,7 @@ Wraithfool
 Wraithshot
 Wrapping
 Wreckhelm
+Wrensong
 Wrothras
 wulf
 Wulf
