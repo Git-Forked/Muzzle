@@ -725,6 +725,7 @@ Muzzle = {
 	'Calenas',
 	'Calencam',
 	'Calendulla',
+	'Calenolas',
 	'Californiabestbear',
 	'Calililda',
 	'Calionor',
