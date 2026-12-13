@@ -278,6 +278,7 @@ Arladriel
 Armorig
 Armst
 Arnif
+Arradon
 Arrieldel
 Arrivo
 Arrowe
@@ -625,6 +626,7 @@ Bregahil
 Bregaith
 Bregalome
 Bregdan
+Breglas
 Bregwulf
 Brendon
 Brengun
@@ -1595,6 +1597,7 @@ Freyakkyn
 Freydn
 Freyraen
 Fribbin
+Fridd
 Fridfigvid
 Fridnathwerd
 Frie
@@ -1878,6 +1881,7 @@ Gwaedhiel
 Gwaelethiel
 Gwaeros
 Gwaethel
+Gwailin
 Gwainerdui
 Gwairovien
 Gwathildol
@@ -2340,6 +2344,7 @@ Kermodei
 Kesalleoaslas
 Ketilvolda
 Kevyriel
+Khade
 Khadijah
 Khaledor
 Khalidune
@@ -2615,6 +2620,7 @@ Lossriel
 Lotaruius
 Loth
 Lothun
+Loutie
 Lowelar
 Loxodonta
 Lucitine
@@ -2653,6 +2659,8 @@ Mactholdui
 Macyeth
 Madagast
 Madragon
+mae
+Mae
 Maedhross
 Maeldhor
 Maelforge
@@ -2874,6 +2882,7 @@ Minaros
 Minestrone
 Minethos
 Mini
+Minikeen
 Minlaith
 Minlee
 Minniscott
