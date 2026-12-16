@@ -208,6 +208,7 @@ Anibalsacristan
 Anklebyter
 Annabeth
 Annarielle
+Anneael
 Annemis
 Annihilation
 Anorgalen
@@ -793,6 +794,7 @@ Celrindar
 Celuaglar
 Celviel
 Cemorva
+Cemorvar
 Cempynn
 Cendrya
 Cenedrilra
@@ -1620,6 +1622,7 @@ Fudou
 Fuldrith
 Fulgram
 Fundir
+Furagrim
 Furbaby
 Furcifer
 Furrbaby
@@ -1916,6 +1919,7 @@ Haitham
 Haivorn
 Halafindel
 Halbranthir
+Haldanar
 Haldaroc
 Haldis
 Halfaran
@@ -2531,6 +2535,7 @@ Liannanor
 Ligmund
 Likkarl
 Lilendinglibrary
+Lilgia
 Lillaieth
 Lillas
 Lilliamae
@@ -2629,6 +2634,7 @@ Lucusbane
 Lucybunny
 Lucycutie
 Ludalin
+Luhireth
 Luladis
 Lumelgar
 Lunazlir
@@ -2692,6 +2698,7 @@ Maillard
 Maiorianvs
 Mairilind
 Mairobhar
+Majid
 Makcu
 Makraken
 Maladirs
@@ -2831,6 +2838,7 @@ Megaera
 Megaevil
 Megamonch
 Meggraen
+Meglynn
 Mehrunissa
 Meisie
 Mekinburgle
@@ -3092,6 +3100,7 @@ Niskaru
 Nissarien
 Nitzz
 Njallr
+Nnyx
 Nonemoreblack
 Nongo
 Noobamir
@@ -3116,6 +3125,7 @@ Nulelirie
 Nulianae
 Numion
 Nurahir
+Nurenfiel
 Nurvollos
 Nyghtshade
 Nykerym
@@ -3163,6 +3173,7 @@ Olliebubba
 Ollurin
 Ologred
 Olokun
+Oloren
 Omegaruler
 Omelia
 Ondmerk
@@ -3233,6 +3244,7 @@ Parvata
 Pasionaria
 Patmustard:
 Patronus
+Peaceable
 Peachfuzy
 Peanutbuttercup
 Pebbles
@@ -3488,6 +3500,7 @@ Rimverond
 Rinerod
 Ringdagar
 Ringdeldam
+Ringorvar
 Rinin
 Rinwulf
 Riparan
@@ -3685,6 +3698,7 @@ Shazadi
 Sheilagh
 Shelbe
 Shelbyy
+Shendell
 Shera
 Sherieth
 Sherirune
@@ -3972,6 +3986,7 @@ Tarvalros
 Tarvillin
 Tarvornion
 Tassarion
+Taterisstillmyname
 Taterswithgravy
 Tathorhen
 Tatines
@@ -4388,6 +4403,7 @@ Vidusith
 Vigmund
 Vikalina
 Vikingur
+Viknuss
 Vildenfiel
 Vilette
 Vilgaila
