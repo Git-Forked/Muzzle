@@ -1,4 +1,6 @@
 -1
+-2
+-3
 Aaeryn
 Aariaa
 Aarrggo
@@ -303,6 +305,7 @@ Arvaleg
 Arvardan
 Arvithion
 Arvold
+Arvorgil
 Arwenya
 Aryasstark
 Aryvandaar
@@ -635,6 +638,7 @@ Bregwulf
 Brendon
 Brengun
 Brenroc
+Breplo
 Brethren
 Briarlyn
 Briarthorn
@@ -2159,6 +2163,7 @@ Insyght
 Insynerate
 Inulluin
 Invincible
+Iolaus
 Iondhilin
 Iorthomund
 Ioseph
@@ -2923,6 +2928,7 @@ Miridhren
 Mirillin
 Mirindis
 Mirionnel
+Mirmetheraen
 Mistalosse
 Mistyraines
 Mithadan
@@ -3063,6 +3069,7 @@ Nelsonord
 Nenaured
 Nenaurod
 Neneva
+Nenuiwen
 Nephril
 Neppie
 Nerariel
@@ -4499,6 +4506,7 @@ Wildie
 Wildorf
 Willegar
 Willough
+Willowdoc
 Wilmoor
 Windi
 Windorsa
@@ -4508,6 +4516,7 @@ Winfreda
 Wingy
 Wingyili
 Wingylas
+Wingyosi
 Winnethepooh
 Winterdance
 Wisemen
