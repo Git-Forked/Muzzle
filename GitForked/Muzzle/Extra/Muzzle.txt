@@ -1033,6 +1033,7 @@ Darcie
 Darcstah
 Darcstar
 Darduipher
+Dariandiddibiddiloin
 Daridun
 Darkbringerr
 Darkvila
@@ -1073,6 +1074,7 @@ Delrael
 Delthirion
 Delyna
 Delyssia
+Demi
 Demiors
 Demoted
 Denethmir
@@ -1299,6 +1301,7 @@ Elcry
 Eldaered
 Eldauriel
 Elderia
+Eldhil
 Eldhirian
 Eldik
 Eldmelion
@@ -1532,6 +1535,7 @@ Filthy
 Fimarith
 Fimbalothir
 Finarphin
+Finchwise
 Fincin
 Findiros
 Findlespell
@@ -1663,6 +1667,7 @@ Gairbo
 Gaisras
 Gakomir
 Galabrandt
+Galadhes
 Galanthril
 Galemthor
 Galfandor
@@ -2121,6 +2126,7 @@ Illeran
 Illevar
 Illiahn
 Illithianos
+Illithus
 Illun
 Illunathros
 Ilmalosse
@@ -3445,6 +3451,7 @@ Rathrandir
 Raudhagen
 Rausaen
 Ravangel
+Ravein
 Ravenfrost
 Ravirja
 Ravvulf
@@ -4560,6 +4567,7 @@ Xaxarrien
 Xenaela
 Xennobia
 Xenthir
+Xerseine
 Xethias
 Xevwyn
 Xial
@@ -4678,6 +4686,8 @@ Zzemily
 Zzeodhrim
 Zzeothorn
 Zziggy
+Zzork
 Zzotrik
+Zzounder
 Zztonewall
 Zztonyscholarsuplies
