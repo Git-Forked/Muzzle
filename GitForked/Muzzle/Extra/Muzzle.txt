@@ -1175,6 +1175,7 @@ Drusse
 Druzy
 Drydsel
 Dualblades
+Dubedat
 Dudeskee
 Dudesweet
 Duindalan
@@ -1719,6 +1720,7 @@ Gerthiel
 Gerxin
 Getoffmycloud
 Gharos
+Gharyth
 Ghellar
 Ghostlovescore
 Ghosts
@@ -2278,6 +2280,7 @@ Jonwhorfin
 Joplaya
 Jorrus
 Josephe
+Joshalin
 Joshiedaelf
 Joybuzzer
 Joycion
@@ -3067,6 +3070,7 @@ Neftimir
 Negativeglow
 Nekronius
 Nekros
+Nelasa
 Neldun
 Nellathrond
 Nellerael
@@ -3203,6 +3207,7 @@ Olokun
 Oloren
 Omegaruler
 Omelia
+Onarol
 Ondmerk
 Onefitty
 Onnelm
@@ -3531,6 +3536,7 @@ Ringdeldam
 Ringorvar
 Rinin
 Rinwulf
+Rionary
 Riparan
 Risiki
 Risiko
@@ -3934,6 +3940,7 @@ Surandiir
 Surreal
 Sustivity
 Sustrai
+Suzbeardeco
 Svalthorn
 Svanfast
 Svani
@@ -4655,6 +4662,7 @@ Zinaleo
 Zingiber
 Zinns
 Zinriel
+Zipididoda
 Zivvie
 Ziyi
 Zizida
