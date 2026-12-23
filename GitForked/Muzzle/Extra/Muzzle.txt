@@ -1073,6 +1073,7 @@ Delauriel
 Delfer
 Delhad
 Dellianna
+Delnirion
 Delrael
 Delthirion
 Delyna
@@ -1413,6 +1414,7 @@ Erhenion
 Eribrandir
 Erifin
 Erinti
+Eristel
 Erriikk
 Ertorias
 Erufinwe
