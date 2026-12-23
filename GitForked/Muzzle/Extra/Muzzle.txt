@@ -37,6 +37,7 @@ Adrildhel
 Adronas
 Aduilwyn
 Aeargost
+Aefgifu
 Aegaine
 Aeglaeca
 Aegornil
@@ -63,6 +64,7 @@ Aerweyn
 Aeswyn
 Aethardiel
 Aethelbald
+Aethelnoth
 Aethelrith
 Aetherealarms
 Aevangeline
@@ -985,6 +987,7 @@ Cyndille
 Cyrildor
 Cyrissjr
 Daaizee
+Daborne
 Dacoit
 Dadbode
 Daeeron
@@ -1861,6 +1864,7 @@ Grimlocked
 Grimmsbehr
 Grimomur
 Grimorin
+Grimour
 Grimowyn
 Grimradd
 Grimrod
@@ -2066,6 +2070,7 @@ Hossenfeffer
 Hourglass
 Houri
 Hrafdun
+Hravnelf
 Hravnhildr
 Hrokrikald
 Hrosdur
@@ -2195,6 +2200,7 @@ Issunboshi
 Issybelle
 Isthrandir
 Istimor
+Isula
 Isyna
 Itachiel
 Ithalros
@@ -2383,6 +2389,7 @@ Khalilrandir
 Kharrus
 Khazhadur
 Khel
+Khelbain
 Khelbonn
 Khelboro
 Kheldori
@@ -3031,6 +3038,7 @@ Nadiae
 Nadira
 Nael
 Naelita
+Naelkin
 Naethnyl
 Nafarrad
 Nahtazu
@@ -3230,6 +3238,7 @@ Ordinaryfool
 Ordsmidr
 Orendir
 Orenwen
+Orestel
 Organdin
 Originalviper
 Orihs
@@ -3885,6 +3894,7 @@ Srordat
 Sscoundrel
 Staffinfections
 Stafton
+Stanli
 Stannlas
 Starkrik
 Starkrolf
@@ -4699,3 +4709,4 @@ Zzotrik
 Zzounder
 Zztonewall
 Zztonyscholarsuplies
+Zzummit
