@@ -117,6 +117,7 @@ Alagosdil
 Alassin
 Alaydia
 Alayta
+Albri
 Alcamacil
 Aldaldan
 Aldaras
@@ -272,6 +273,7 @@ Arguith
 Arheida
 Ariawulf
 Ariebear
+Ariella
 Ariezen
 Arigel
 Arilindir
@@ -413,6 +415,7 @@ Baheeby
 Bahogbilat
 Baingoleth
 Baintauriel
+Bairlore
 Baka
 Baladir
 Balchona
@@ -529,6 +532,7 @@ Beradthir
 Berandir
 Beraniel
 Beravelda
+Beraven
 Berduinel
 Berenith
 Berenthir
@@ -1007,6 +1011,7 @@ Dagarvarth
 Dagdreth
 Daggni
 Daggonit
+Dagmundir
 Dagonei
 Dagornir
 Dagothlos
@@ -1256,6 +1261,7 @@ Ece
 Ececap
 Echaeron
 Ecled
+Ectelion
 Edainne
 Edelewine
 Edenfiel
@@ -1771,6 +1777,7 @@ Gilvorthos
 Gimiimoorbob
 Gimlael
 Ginjii
+Ginkto
 Gisbournne
 Gisela
 Gitsandshiggles
@@ -1947,6 +1954,7 @@ Halafindel
 Halbranthir
 Haldanar
 Haldaroc
+Halderth
 Haldis
 Halfaran
 Halffo
@@ -2309,6 +2317,7 @@ Junoh
 Jurelle
 Justahobbit
 Justicia
+Jwillvin
 Kadala
 Kadyn
 Kaelthra
@@ -2456,6 +2465,7 @@ Kornpop
 Kortskegg
 Kothog
 Kovaskahn
+Kravinicus
 Krayoneaterwe
 Kristtorn
 Krombur
@@ -2472,6 +2482,7 @@ Krykey
 Krylor
 Krymari
 Krymin
+Kryruke
 Kryssara
 Krystacia
 Krystic
@@ -2699,6 +2710,7 @@ Lyricborn
 Lyrielle
 Lysandoc
 Lysannis
+Lytariel
 Lyuda
 Mabath
 Macgimli
@@ -3086,6 +3098,7 @@ Naviela
 Nefte
 Neftimir
 Negativeglow
+Nekrolyte
 Nekronius
 Nekros
 Nelasa
@@ -3163,6 +3176,7 @@ Norlandoc
 Nornagest
 North
 Northarin
+Norz
 Nosaphor
 Nosro
 Notdutybound
@@ -3659,6 +3673,7 @@ Sandrine
 sandwich
 Saponatheim
 Sarahaphina
+Sarasthiel
 Sarbec
 Sarcastard
 Sardred
@@ -3975,6 +3990,7 @@ Svetlagund
 Swaim
 Swanmir
 Swiftfalcon
+Switlin
 Swordbilliam
 Swyndel
 Sylestone
@@ -4088,6 +4104,7 @@ Terodal
 Tesseract
 Tesslynn
 Tessni
+Thae
 Thak
 Thalgul
 Thalian
@@ -4428,6 +4445,7 @@ Varl
 Varlam
 Varun
 Vashmir
+Vashros
 Vashtiel
 Vastien
 Vathwen
@@ -4439,6 +4457,7 @@ Vedok
 Veilo
 Vekil
 Velegorn
+Velenweth
 Velexanna
 Velladona
 Vellwen
@@ -4487,6 +4506,7 @@ Vivian
 Vixen
 Vizzini
 Vlori
+Vodek
 Vodkihad
 Voknur
 Vokolog
