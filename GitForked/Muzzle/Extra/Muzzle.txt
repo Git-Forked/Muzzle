@@ -1293,6 +1293,7 @@ Eharlen
 Ehlanor
 Eichbert
 Eidan
+Eifonix
 Eilianeth
 Eilrandir
 Eimi
@@ -4260,6 +4261,7 @@ Topazfey
 Topoftheworld
 Toranduil
 Torarandir
+Torbert
 Torbor
 Torcal
 Torenham
