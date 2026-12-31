@@ -492,6 +492,7 @@ Beijabar
 Beirodren
 Belegnith
 Belegurion
+Belenoras
 Beleriandras
 Belhiwel
 Beliandra
@@ -4367,6 +4368,7 @@ Ulfheid
 Ulfmar
 Ulfryn
 Ulfthryth
+Ullborn
 Ullorviel
 Ulmadir
 Ulnirhael
