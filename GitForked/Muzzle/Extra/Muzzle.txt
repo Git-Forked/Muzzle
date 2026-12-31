@@ -151,6 +151,7 @@ Allasandor
 Allieone
 Allmypets
 Allran
+Almira
 Aloriel
 Aloriendel
 Alovar
@@ -1420,6 +1421,7 @@ Equdren
 Eramor
 Erass
 Eredrimbel
+Erefor
 Erendriell
 Erhenion
 Eribrandir
@@ -3661,6 +3663,7 @@ Saelamlug
 Saelorean
 Saenuidhil
 Saerami
+Saeranfie
 Saerendhros
 Saerith
 Saerntym
@@ -3676,6 +3679,7 @@ Saligil
 Salinity
 Salliboo
 Saltyoldcurmudgeon
+Saludiriel
 Samieth
 Samlin
 Sammya
