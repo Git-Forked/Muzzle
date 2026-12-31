@@ -2365,6 +2365,7 @@ Karwise
 Karyn
 Kashbold
 Kasya
+Kataar
 Katamari
 Katananeko
 Katarinah
@@ -2556,6 +2557,7 @@ Lathrandhil
 Lathrom
 Laueliree
 Lauradir
+Lauregil
 Laureleth
 Laurelinarien
 Lavindaria
@@ -3397,6 +3399,7 @@ Polynya
 Pontin
 Popard
 popcorn
+Poppcorn
 Posthumously
 Potaato
 Potbelly
@@ -3619,6 +3622,9 @@ Rozalynn
 Rozarron
 Rrandgrid
 Ruannariel
+ruby
+Ruby
+Rubyrune
 Rubysilver
 Rucket
 Rudalla
@@ -3998,6 +4004,7 @@ Swanmir
 Swiftfalcon
 Switlin
 Swordbilliam
+Swordfish
 Swyndel
 Sylestone
 Sylie
@@ -4518,6 +4525,7 @@ Voknur
 Vokolog
 Volbuc
 Vorandil
+Voronix
 Vorr
 Voruuk
 Vrasska
@@ -4708,6 +4716,7 @@ Zhadki
 Zifnyy
 Zigurr
 zilla
+Zillie
 Zimmie
 Zinaleo
 Zingiber
